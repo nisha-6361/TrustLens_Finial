@@ -1,63 +1,18 @@
+# Python virtual environments
+venv/
+venv312/
+venv311/
+trustlens312/
+.venv/
+
 # Python cache
 __pycache__/
-*.py[cod]
+*.pyc
 *.pyo
 
-# Virtual environments
-.venv/
-venv/
-env/
-
-# Environment variables and secrets
-.env
-.env.*
-!.env.example
-
-# Streamlit configuration secrets
-.streamlit/secrets.toml
-
-# IDE settings
+# IDE files
 .vscode/
-.idea/
-
-# Operating system files
-.DS_Store
-Thumbs.db
-desktop.ini
 
 # Temporary files
 *.tmp
-*.temp
-temp/
-tmp/
-uploads/
 *.log
-
-# Model training artifacts
-checkpoints/
-runs/
-wandb/
-
-# Large trained models
-*.pt
-*.pth
-*.h5
-*.keras
-*.onnx
-
-# Dataset files - avoid uploading large datasets
-Dataset/
-dataset/
-datasets/
-data/
-*.zip
-*.7z
-
-# Local database files
-*.db
-*.sqlite
-*.sqlite3
-
-# Generated reports
-generated_reports/
-reports/output/
